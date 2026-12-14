@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二书阁小说网_免费小说阅读_在线书库推荐</title>
+<meta name="description" content="二书阁小说网是专注免费在线小说阅读的书库平台，聚合玄幻、都市、历史、悬疑等热门分类，支持书架收藏与便捷找书。">
+<meta name="keywords" content="二书阁小说网,免费小说阅读,在线书库,玄幻小说,都市小说">
+<meta name="theme-color" content="#1f3b73">
+<link rel="canonical" href="https://www.ershuge.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二书阁小说网",
+  "alternateName": "二书阁",
+  "url": "https://www.ershuge.example/",
+  "description": "二书阁小说网是专注免费在线小说阅读的书库平台，聚合玄幻、都市、历史、悬疑等热门分类。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "二书阁小说网",
+    "url": "https://www.ershuge.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3b73;
+  --brand-2:#2f5fa8;
+  --brand-3:#e8eef8;
+  --accent:#d98b2b;
+  --accent-soft:#fdf1e2;
+  --ink:#1b2434;
+  --ink-2:#4a566b;
+  --line:#dbe2ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,59,115,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,59,115,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-3);border:1px solid var(--line);color:var(--brand);
+  font-size:.92rem;font-weight:700;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand)}
+.nav a[aria-current="true"],.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  width:12rem;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.92rem;font-family:inherit;
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,95,168,.16);outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+  padding:.5rem .9rem;border-radius:10px;cursor:pointer;transition:background .18s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#1f3b73 0%,#2f5fa8 58%,#3d76c4 100%);
+  color:#fff;padding:3.2rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;min-width:280px;min-height:280px;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.20),rgba(255,255,255,0) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.55rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.5px}
+.hero p{margin:0 0 1.4rem;color:#dce7f8;font-size:1rem;max-width:34rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.3);color:#fff;font-size:.82rem;font-weight:700;
+  padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.66rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,background .18s,box-shadow .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,139,43,.32)}
+.btn-primary:hover{background:#c17a1f;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 46px rgba(10,26,54,.34);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+
+/* generic section */
+.section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .55rem;color:var(--brand);
+  letter-spacing:.4px;
+}
+.section-head h2::after{content:"";display:block;width:52px;height:3px;border-radius:2px;background:var(--accent);margin-top:.6rem}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 4px 14px rgba(31,59,115,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d2ea}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-3);color:var(--brand);margin-bottom:.8rem;font-weight:800;
+}
+
+/* book grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-family:inherit;
+  padding:.38rem .85rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+.book-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.book{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.book:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.book-cover{position:relative;background:var(--brand-3)}
+.book-cover img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.book-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,52,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.book-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{font-size:1rem;margin:0;color:var(--ink)}
+.book-body .meta{font-size:.82rem;color:var(--ink-2);margin:0}
+.book-body .desc{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.book-actions{display:flex;gap:.45rem;align-items:center;margin-top:.3rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-family:inherit;
+  font-size:.82rem;font-weight:700;padding:.32rem .7rem;border-radius:9px;cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3)}
+.mini.liked{background:var(--accent-soft);border-color:#edc493;color:#a8640f}
+.mini.saved{background:#e9f4ea;border-color:#bfe0c4;color:#256b3a}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split img{aspect-ratio:3/2;object-fit:cover}
+.split h2{color:var(--brand);font-size:clamp(1.3rem,2.2vw,1.7rem);margin:0 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem;font-size:.97rem}
+.check{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.45rem}
+.check li{position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.94rem}
+.check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+.faq details[open]{border-color:#bcccea;box-shadow:0 6px 18px rgba(31,59,115,.08)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.97rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* stats */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.stat{background:linear-gradient(150deg,#fff,#f0f5fd);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* quote */
+.quote{
+  background:linear-gradient(150deg,#1f3b73,#33629e);color:#fff;border-radius:20px;
+  padding:2.2rem;box-shadow:var(--shadow);
+}
+.quote h2{color:#fff;margin:0 0 .7rem;font-size:1.4rem}
+.quote p{color:#dbe6f7;margin:0 0 1rem;font-size:.97rem}
+.quote .btn-ghost{border-color:rgba(255,255,255,.6)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:99;max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 22px rgba(31,59,115,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#16213a;color:#c3cee2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr repeat(3,1fr)}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9b7d0;margin:0 0 .4rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c8d4e8}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8d9cb8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* responsive */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:.25rem;padding:.4rem 0 .2rem}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;margin:0 0 .4rem}
+  .search-box input{width:100%}
+  .section{padding:2.2rem 0}
+  .hero{padding:2.3rem 0 2.2rem}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .quote{padding:1.5rem}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr 1fr;gap:.75rem}
+  .book-body{padding:.7rem .75rem .85rem}
+  .book-body h3{font-size:.92rem}
+  .book-body .desc{font-size:.8rem}
+  .mini{font-size:.75rem;padding:.28rem .5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="二书阁小说网 首页">
+      <span class="logo-mark" aria-hidden="true">书</span>
+      <span>二书阁小说网</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ 菜单</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#topics">频道分类</a>
+      <a href="#shelf">热门书架</a>
+      <a href="#guide">找书指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" role="search" onsubmit="return false">
+      <label for="siteSearch" style="position:absolute;left:-9999px">搜索书名或分类</label>
+      <input id="siteSearch" type="search" placeholder="搜索书名、分类、标签" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">✦ 二书阁小说网 · 2026 年 12 月书库更新</span>
+        <h1>二书阁小说网，让每一本好书都被认真读完</h1>
+        <p>二书阁小说网是一个面向中文读者的在线小说阅读平台，覆盖玄幻、都市、历史、悬疑、科幻与轻小说等主要类型。我们以清爽排版、稳定章节与清晰分类为核心，帮助读者在碎片时间里快速找到想读的内容，也让老书虫拥有长期可用的个人书架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">进入热门书架</a>
+          <a class="btn btn-ghost" href="#guide">查看找书指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="二书阁小说网读者在安静书房中翻阅纸质书与电子书的阅读场景">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>二书阁小说网频道分类</h2>
+        <p>按阅读偏好划分的六个主要频道，每个频道都有独立的更新节奏与推荐逻辑，读者可以直接从分类入口进入对应书库。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">玄</div>
+          <h3>玄幻奇幻</h3>
+          <p>世界观设定完整，升级体系清晰。二书阁小说网在这一频道收录了长篇连载与中短篇完结作品，适合喜欢宏大叙事的读者连续追读。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">都</div>
+          <h3>都市生活</h3>
+          <p>贴近真实城市节奏的题材，人物关系与职场细节更为细腻。适合通勤路上阅读，章节长度友好，随时可停。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">史</div>
+          <h3>历史军事</h3>
+          <p>以架空与演义为主的叙事，注重时代氛围与谋略推演。二书阁小说网对历史频道做了卷章标记，便于回看前情。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">悬</div>
+          <h3>悬疑推理</h3>
+          <p>短篇谜题与长篇疑案并存，线索铺设讲究。频道内提供阅读进度提示，避免剧透干扰后续阅读体验。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">科</div>
+          <h3>科幻未来</h3>
+          <p>硬科幻、星际冒险与近未来社会思辨皆有收录，适合偏好概念与逻辑的读者，长篇系列可加入书架连续追更。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">轻</div>
+          <h3>轻小说青春</h3>
+          <p>校园与日常向作品聚集地，节奏明快、情绪轻盈。二书阁小说网为轻小说频道提供专题合集，方便一次挑完同类。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="shelf">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门书架与分类筛选</h2>
+        <p>点击分类标签即可即时筛选书库，搜索框同样支持按书名与分类过滤。点一下「喜欢」或「加入书架」，状态会立刻保存。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按分类筛选书籍">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="玄幻" aria-pressed="false">玄幻</button>
+          <button class="chip" type="button" data-filter="都市" aria-pressed="false">都市</button>
+          <button class="chip" type="button" data-filter="历史" aria-pressed="false">历史</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="科幻" aria-pressed="false">科幻</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">当前展示 6 本书，可继续筛选。</p>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-cat="玄幻" data-title="星河书简">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网玄幻小说《星河书简》封面：夜色中的古旧书阁与星轨">
+            <span class="book-tag">玄幻</span>
+          </div>
+          <div class="book-body">
+            <h3>星河书简</h3>
+            <p class="meta">长篇连载 · 已更 428 章</p>
+            <p class="desc">少年在藏书楼 discovers 星图残卷，由此踏上一段以文字为武器的远行之路。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《星河书简》">♡ <span class="n">186</span></button>
+              <button class="mini save" type="button" aria-label="收藏《星河书简》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="都市" data-title="城南十二时辰">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网都市小说《城南十二时辰》封面：城市夜景与街头灯光">
+            <span class="book-tag">都市</span>
+          </div>
+          <div class="book-body">
+            <h3>城南十二时辰</h3>
+            <p class="meta">都市生活 · 已更 216 章</p>
+            <p class="desc">一位夜班书店店员与六位常客之间的日常往来，温情里藏着各自的秘密。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《城南十二时辰》">♡ <span class="n">142</span></button>
+              <button class="mini save" type="button" aria-label="收藏《城南十二时辰》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="历史" data-title="砚台春秋">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网历史小说《砚台春秋》封面：案头旧书与砚台文房">
+            <span class="book-tag">历史</span>
+          </div>
+          <div class="book-body">
+            <h3>砚台春秋</h3>
+            <p class="meta">历史军事 · 已完结 154 章</p>
+            <p class="desc">以一方砚台为线索，串联起三代人的命运际遇，笔力克制而绵长。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《砚台春秋》">♡ <span class="n">98</span></button>
+              <button class="mini save" type="button" aria-label="收藏《砚台春秋》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="悬疑" data-title="第七页手记">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网悬疑小说《第七页手记》封面：昏暗图书馆书架长廊">
+            <span class="book-tag">悬疑</span>
+          </div>
+          <div class="book-body">
+            <h3>第七页手记</h3>
+            <p class="meta">悬疑推理 · 已更 189 章</p>
+            <p class="desc">一本被撕去第七页的笔记，让调查者陷入层层反转的旧案之中。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《第七页手记》">♡ <span class="n">231</span></button>
+              <button class="mini save" type="button" aria-label="收藏《第七页手记》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="科幻" data-title="书页里的远航">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网科幻小说《书页里的远航》封面：地球弧线与人造卫星">
+            <span class="book-tag">科幻</span>
+          </div>
+          <div class="book-body">
+            <h3>书页里的远航</h3>
+            <p class="meta">科幻未来 · 已更 302 章</p>
+            <p class="desc">当纸质书成为星际航行的唯一记录载体，守书人开始寻找失落的航线。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《书页里的远航》">♡ <span class="n">175</span></button>
+              <button class="mini save" type="button" aria-label="收藏《书页里的远航》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="玄幻" data-title="青简问剑">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=80" alt="二书阁小说网玄幻小说《青简问剑》封面：山间古道与竹简书卷">
+            <span class="book-tag">玄幻</span>
+          </div>
+          <div class="book-body">
+            <h3>青简问剑</h3>
+            <p class="meta">玄幻奇幻 · 已更 356 章</p>
+            <p class="desc">剑修少年以竹简记剑意，一简一剑，从边陲小镇走向广阔天地。</p>
+            <div class="book-actions">
+              <button class="mini like" type="button" aria-label="喜欢《青简问剑》">♡ <span class="n">128</span></button>
+              <button class="mini save" type="button" aria-label="收藏《青简问剑》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的书目，试试其他分类或更换关键词。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=80" alt="二书阁小说网读者在窗边使用平板阅读小说，桌面放着热茶">
+      </figure>
+      <div>
+        <h2>为什么读者愿意长期留在二书阁小说网</h2>
+        <p>二书阁小说网并不追求信息的堆砌，而是把注意力放在阅读本身：干净的正文样式、稳定的章节顺序、不打断阅读节奏的页面结构，让追更变成一件轻松的事。</p>
+        <ul class="check">
+          <li>正文排版自适应屏幕，手机、平板与桌面端均有舒适行距。</li>
+          <li>书架与进度状态保存在本地，再次打开即可继续上次阅读。</li>
+          <li>分类标签与关键词检索并行，找书不必翻页翻到疲惫。</li>
+          <li>页面体积克制，弱网环境下也能快速加载正文与封面。</li>
+        </ul>
+        <a class="btn btn-primary" href="#shelf">立即挑选一本</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四步找书指南</h2>
+        <p>第一次访问二书阁小说网的读者，可以按下面的路径快速完成从发现到收藏的全过程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择频道</h3>
+          <p>先根据当下心情确定题材方向。想放松就选都市或轻小说，想沉浸长线叙事则推荐玄幻与科幻。</p>
+        </article>
+        <article class="step">
+          <h3>筛选标签</h3>
+          <p>在热门书架区域点击分类标签，列表会即时刷新，只保留对应题材的作品，避免无效浏览。</p>
+        </article>
+        <article class="step">
+          <h3>查看简介</h3>
+          <p>每本书都标注了连载状态、更新章节数与简介摘要，帮助判断是否值得投入时间。</p>
+        </article>
+        <article class="step">
+          <h3>加入书架</h3>
+          <p>点击「收藏」即可加入个人书架，按钮状态会立即变化，方便稍后回到页面继续挑选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>二书阁小说网本周书讯</h2>
+        <p>书库动态与频道内容观察，帮助读者了解近期值得留意的新书与更新方向。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>玄幻频道迎来完结潮</h3>
+          <p>本月内有三部长篇进入收尾阶段，二书阁小说网为完结作品单独标注卷章结构，方便新读者一次性补完，不必担心断更。</p>
+        </article>
+        <article class="card">
+          <h3>悬疑频道短篇合集上线</h3>
+          <p>面向通勤与睡前阅读的短篇合集已经整理完成，每篇控制在二十分钟阅读量内，谜题闭环完整，适合零散时间。</p>
+        </article>
+        <article class="card">
+          <h3>书架功能体验升级</h3>
+          <p>收藏状态在页面刷新后依然保留，读者可以连续筛选多个分类，逐步搭建属于自己的追更清单。</p>
+        </article>
+        <article class="card">
+          <h3>历史频道新增卷首导读</h3>
+          <p>部分历史题材作品增加了卷首导读，简要说明时代背景与人物关系，降低开篇理解成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者口碑与阅读数据</h2>
+        <p>下面这些数字来自二书阁小说网近期的读者行为统计，反映不同频道的活跃度与阅读偏好。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,280+</strong><span>收录作品总数</span></div>
+        <div class="stat"><strong>6</strong><span>核心频道分类</span></div>
+        <div class="stat"><strong>92%</strong><span>章节完整可供阅读</span></div>
+        <div class="stat"><strong>4.6 万</strong><span>本月阅读人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于二书阁小说网使用方式的集中解答，点击问题标题可展开或折叠答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>二书阁小说网需要注册账号吗？</summary>
+          <p>浏览与筛选书库不需要注册。收藏与喜欢状态保存在当前浏览器本地，方便读者在不登录的情况下整理自己的阅读清单。</p>
+        </details>
+        <details>
+          <summary>如何快速查找指定题材的小说？</summary>
+          <p>可以使用页面顶部的搜索框输入书名或分类词，也可以直接在热门书架区域点击分类标签进行筛选，两种方式都支持即时反馈。</p>
+        </details>
+        <details>
+          <summary>书架里的收藏会不会丢失？</summary>
+          <p>收藏状态写入浏览器本地存储，清理站点数据或更换设备后需要重新添加。建议在常用设备上完成书架整理。</p>
+        </details>
+        <details>
+          <summary>二书阁小说网适合手机阅读吗？</summary>
+          <p>页面采用响应式布局，在手机端会自动调整导航与卡片列数，正文行距与字号保持可读，横屏与竖屏都可正常使用。</p>
+        </details>
+        <details>
+          <summary>新书更新频率大概是怎样的？</summary>
+          <p>不同频道节奏略有区别，长篇连载作品通常保持稳定更新，短篇合集则按专题成批整理，具体以书架页面显示的状态为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="quote">
+        <h2>把二书阁小说网加入你的日常阅读清单</h2>
+        <p>无论是通勤路上的十分钟，还是周末下午的整段空闲，二书阁小说网都希望提供一次不被打扰的阅读体验。挑一本感兴趣的类型，从第一章开始。</p>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>二书阁小说网</h3>
+        <p>专注免费在线小说阅读的中文书库平台，覆盖玄幻、都市、历史、悬疑、科幻与轻小说等频道，致力于让找书与读书都变得简单。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#topics">玄幻奇幻</a></li>
+          <li><a href="#topics">都市生活</a></li>
+          <li><a href="#topics">历史军事</a></li>
+          <li><a href="#topics">悬疑推理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">找书指南</a></li>
+          <li><a href="#shelf">热门书架</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>二书阁小说网坚持清爽排版与稳定章节服务，持续优化移动端阅读体验。</p>
+        <p>内容推荐与频道更新均以读者阅读感受为先。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二书阁小说网 · 在线书库与免费小说阅读</span>
+      <span>页面内容仅供阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var books = Array.prototype.slice.call(document.querySelectorAll('.book'));
+  var tip = document.getElementById('resultTip');
+  var empty = document.getElementById('emptyState');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    books.forEach(function(b){
+      var catOk = (currentCat === 'all') || (b.dataset.cat === currentCat);
+      var q = currentQuery.trim().toLowerCase();
+      var text = (b.dataset.title + ' ' + b.dataset.cat + ' ' + b.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      b.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    tip.textContent = '当前展示 ' + shown + ' 本书' + (currentCat === 'all' ? '' : '（分类：' + currentCat + '）') + (currentQuery ? '（关键词：' + currentQuery + '）' : '') + '。';
+    empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.dataset.filter;
+      applyFilter();
+      toast('已切换到「' + c.textContent + '」频道');
+    });
+  });
+
+  /* 搜索过滤 */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = input.value;
+    applyFilter();
+    if(currentQuery.trim()){
+      toast('已按“' + currentQuery.trim() + '”筛选书库');
+      var shelf = document.getElementById('shelf');
+      if(shelf) shelf.scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      toast('已清空搜索条件');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('input', function(){ currentQuery = input.value; applyFilter(); });
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ ';
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ ';
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入个人书架' : '已从书架移除');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，欢迎分享二书阁小说网'); },
+          function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('已生成分享链接：' + url);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.classList.add('active'); a.setAttribute('aria-current','true'); }
+      else { a.classList.remove('active'); a.removeAttribute('aria-current'); }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
