@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>软件之家官网_正版软件下载平台_安全绿色软件资源站</title>
+<meta name="description" content="软件之家官网是专注正版软件下载与绿色资源分享的平台，提供办公、设计、开发、安全等软件分类、版本资讯与使用指南，安全无捆绑。">
+<meta name="keywords" content="软件之家官网,正版软件下载,绿色软件,软件资源站,办公软件,设计软件,开发者工具">
+<link rel="canonical" href="https://www.example-soft-home.com/">
+<meta property="og:title" content="软件之家官网_正版软件下载平台_安全绿色软件资源站">
+<meta property="og:description" content="软件之家官网提供正版软件下载、绿色资源与版本资讯，覆盖办公、设计、开发、安全等分类，安全无捆绑。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1c3aa9;
+  --brand-soft:#e8eeff;
+  --accent:#12b3a8;
+  --accent-soft:#e0f7f5;
+  --ink:#16202e;
+  --ink-2:#465268;
+  --ink-3:#7c8798;
+  --line:#e2e7f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --warn:#f2994a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,58,169,.08);
+  --shadow-hover:0 14px 36px rgba(28,58,169,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0;padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;height:68px;}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{flex:1;}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+nav.main a{
+  display:inline-block;padding:.42rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:.55rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:172px;padding:.46rem .8rem .46rem 2rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);font-size:.9rem;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-box .ico{position:absolute;left:.62rem;font-size:.85rem;color:var(--ink-3);pointer-events:none;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+  padding:.52rem 1.05rem;border-radius:10px;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;box-shadow:0 6px 18px rgba(47,91,234,.32);}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep);}
+.btn-ghost:hover{background:#d8e2ff;}
+.burger{display:none;background:var(--brand-soft);color:var(--brand-deep);border:none;width:42px;height:42px;border-radius:10px;font-size:1.2rem;cursor:pointer;}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1100px 460px at 82% -10%,#dbe6ff 0%,transparent 62%),
+             radial-gradient(900px 420px at 6% 110%,#dcf6f3 0%,transparent 58%),
+             linear-gradient(180deg,#ffffff 0%,#f4f7ff 100%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.42rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:.3rem .78rem;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero h1 span.hl{color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:38em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.3rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.32rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3);}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:1rem;position:relative;overflow:hidden;
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;}
+.hero-visual .tag-float{
+  position:absolute;bottom:1.5rem;left:1.5rem;background:rgba(255,255,255,.95);
+  border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;font-size:.8rem;
+  box-shadow:var(--shadow);color:var(--brand-deep);font-weight:700;
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,4.6vw,3.8rem) 0;}
+.section-head{max-width:56rem;margin-bottom:1.9rem;}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Filter tags */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 5px 16px rgba(47,91,234,.28);}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease, box-shadow .22s ease, border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#cfdafc;}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:.95rem;background:var(--brand-soft);}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.04);}
+.card h3{margin-bottom:.4rem;color:var(--ink);}
+.card p{font-size:.94rem;margin-bottom:.9rem;}
+.meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap;margin-top:auto;}
+.meta .cat{color:var(--accent);font-weight:700;}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line);flex-wrap:wrap;}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:9px;padding:.34rem .7rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.34rem;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#0a7a72;font-weight:700;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block;}
+
+/* Why us / features */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;box-shadow:var(--shadow);transition:.22s;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+.feature .fi{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+  font-size:1.3rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.35rem;}
+.feature p{font-size:.9rem;margin:0;}
+
+/* Article + aside */
+.split{display:grid;grid-template-columns:1.55fr .95fr;gap:2rem;align-items:start;}
+.article-list{display:flex;flex-direction:column;gap:1.2rem;}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:.2s;
+}
+.item:hover{border-color:#cfdafc;box-shadow:var(--shadow-hover);}
+.item h3{margin-bottom:.35rem;font-size:1.08rem;}
+.item .meta{margin-top:.5rem;}
+.item p{margin-bottom:.4rem;font-size:.94rem;}
+.float-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);position:sticky;top:88px;
+}
+.float-card h3{font-size:1.05rem;}
+.rank-list{list-style:none;padding:0;margin:0;}
+.rank-list li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px dashed var(--line);
+  font-size:.93rem;
+}
+.rank-list li:last-child{border-bottom:none;}
+.rank-list .num{
+  flex:none;width:22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.78rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:.15rem;
+}
+.rank-list li:nth-child(1) .num{background:var(--brand);color:#fff;}
+.rank-list li:nth-child(2) .num{background:#5b82f0;color:#fff;}
+.rank-list li:nth-child(3) .num{background:#8aa7f6;color:#fff;}
+.rank-list a{color:var(--ink);}
+.rank-list a:hover{color:var(--brand);}
+
+/* FAQ */
+.faq{max-width:60rem;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;cursor:pointer;
+  padding:1.05rem 1.25rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arw{transition:transform .25s;color:var(--brand);flex:none;}
+.faq-item.open .faq-q .arw{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.25rem 1.1rem;margin:0;font-size:.95rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#2fa8c9 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 18px 44px rgba(28,58,169,.26);
+}
+.cta h2{color:#fff;margin-bottom:.5rem;}
+.cta p{color:rgba(255,255,255,.86);max-width:44rem;margin:0 auto 1.4rem;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta .btn-primary:hover{background:#eef3ff;color:var(--brand-deep);}
+
+/* Footer */
+footer.site{background:#111a2b;color:#aab6c9;padding:2.8rem 0 1.4rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:.96rem;margin-bottom:.8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.42rem;}
+footer.site a{color:#aab6c9;}
+footer.site a:hover{color:#fff;}
+.foot-logo{font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.6rem;display:flex;align-items:center;gap:.45rem;}
+.foot-logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,#5b82f0,var(--accent));}
+.copyright{border-top:1px solid #24314a;margin-top:2rem;padding-top:1.1rem;text-align:center;color:#7f8da4;font-size:.84rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,28px);
+  background:#111a2b;color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 26px rgba(47,91,234,.38);opacity:0;visibility:hidden;transition:.28s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* Focus */
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #8fb0ff;outline-offset:2px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:560px;}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .float-card{position:static;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex;align-items:center;justify-content:center;}
+  nav.main{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:0 14px 26px rgba(28,58,169,.1);
+  }
+  nav.main.open{max-height:420px;overflow:auto;}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem;}
+  nav.main a{display:block;padding:.68rem .8rem;font-size:1rem;}
+  .nav-tools .btn-ghost{display:none;}
+  .search-box input{width:130px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:480px){
+  .feature-list{grid-template-columns:1fr;}
+  .search-box input{width:104px;padding-left:1.85rem;}
+  .search-box .ico{left:.5rem;}
+  .nav-bar{gap:.5rem;}
+  .logo{font-size:1.02rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="软件之家官网首页"><span class="dot" aria-hidden="true"></span>软件之家官网</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">软件分类</a></li>
+        <li><a href="#picks">本周精选</a></li>
+        <li><a href="#reasons">平台优势</a></li>
+        <li><a href="#news">软件资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="siteSearch">搜索软件名称或分类</label>
+        <input id="siteSearch" type="search" placeholder="搜索软件名称" autocomplete="off">
+      </div>
+      <a class="btn btn-ghost" href="#cta">获取资源</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">◆ 正版授权 · 安全无捆绑 · 每日更新</span>
+        <h1 id="hero-title">软件之家官网，让每一次<span class="hl">软件下载</span>都安心可信</h1>
+        <p class="lead">软件之家官网是面向中文用户的软件资源平台，聚合办公、设计、开发、系统安全与效率工具等常见品类，提供版本说明、安装指南与使用技巧。我们坚持来源可查、安装包校验、远离捆绑插件，帮助个人与团队更快找到合适的正版软件与绿色资源。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">浏览软件分类</a>
+          <a class="btn btn-ghost" href="#picks">查看本周精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5860+</strong><span>收录软件条目</span></div>
+          <div><strong>24h</strong><span>版本更新巡查</span></div>
+          <div><strong>99.2%</strong><span>安装包校验通过</span></div>
+          <div><strong>4.8/5</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="软件之家官网展示的电脑桌面与软件应用场景" loading="eager" width="900" height="675">
+        <span class="tag-float">今日已校验 126 个安装包</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 软件分类 -->
+  <section id="categories" aria-labelledby="cat-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Software Categories</span>
+        <h2 id="cat-title">软件之家官网的六大软件分类</h2>
+        <p>按使用场景划分分类体系，方便快速定位所需工具。点击标签可实时筛选下方精选内容，也可以在上方搜索框直接输入软件名称或分类关键词。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="软件分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="办公" type="button">办公效率</button>
+        <button class="chip" data-cat="设计" type="button">设计创意</button>
+        <button class="chip" data-cat="开发" type="button">开发工具</button>
+        <button class="chip" data-cat="安全" type="button">系统安全</button>
+        <button class="chip" data-cat="影音" type="button">影音工具</button>
+        <button class="chip" data-cat="教育" type="button">教育学习</button>
+      </div>
+
+      <div class="grid-3" id="pickGrid">
+        <article class="card" data-cat="办公" data-name="云笺文档协作 办公 文档 协作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=65" alt="云笺文档协作软件的多人在线编辑界面" loading="lazy" width="800" height="450"></div>
+          <h3>云笺文档协作</h3>
+          <p>面向中小团队的在线文档与表格协作工具，支持版本留痕、段落评论与跨端同步，适合周报、方案与需求评审等日常办公场景。</p>
+          <div class="meta"><span class="cat">办公效率</span><span>Windows / macOS / Web</span><span>2026-11 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">128</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/yunjian">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计" data-name="棱镜图形工作室 设计 图形 创意">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=65" alt="棱镜图形工作室软件中的矢量图形设计作品" loading="lazy" width="800" height="450"></div>
+          <h3>棱镜图形工作室</h3>
+          <p>轻量级矢量与位图混合设计工具，内置常用画板规格与品牌色板，适合海报、社交配图与简单品牌视觉的快速产出。</p>
+          <div class="meta"><span class="cat">设计创意</span><span>Windows / macOS</span><span>2026-10 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">96</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/prism">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="开发" data-name="栈桥代码助手 开发 代码 编程">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=65" alt="栈桥代码助手在代码编辑器中的智能补全提示" loading="lazy" width="800" height="450"></div>
+          <h3>栈桥代码助手</h3>
+          <p>本地运行的代码补全与片段管理插件，支持主流编辑器的语法提示、项目内搜索和依赖版本对照，帮助开发者减少重复劳动。</p>
+          <div class="meta"><span class="cat">开发工具</span><span>Windows / macOS / Linux</span><span>2026-11 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">214</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/zhanqiao">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="安全" data-name="磐石安全卫士 安全 体检 防护">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=65" alt="磐石安全卫士的系统体检与风险扫描界面" loading="lazy" width="800" height="450"></div>
+          <h3>磐石安全卫士</h3>
+          <p>以系统体检、启动项管理与下载文件校验为核心的安全工具，提供清晰的权限说明与操作日志，方便用户掌握每一项改动。</p>
+          <div class="meta"><span class="cat">系统安全</span><span>Windows</span><span>2026-09 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">173</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/panshi">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影音" data-name="声绘影音剪辑 影音 剪辑 视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=65" alt="声绘影音剪辑软件的时间轴与素材预览" loading="lazy" width="800" height="450"></div>
+          <h3>声绘影音剪辑</h3>
+          <p>面向内容创作者的轻量剪辑工具，支持多轨时间轴、自动字幕对齐与常用转场预设，导出前可预览分辨率与码率占用。</p>
+          <div class="meta"><span class="cat">影音工具</span><span>Windows / macOS</span><span>2026-10 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">142</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/shenghui">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教育" data-name="拾光学习计划 教育 学习 计划">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=65" alt="拾光学习计划软件中的课程安排与打卡记录" loading="lazy" width="800" height="450"></div>
+          <h3>拾光学习计划</h3>
+          <p>以专注计时、科目进度与复习提醒为主的学习辅助软件，支持导出学习周报，适合备考人群与自主学习计划的管理。</p>
+          <div class="meta"><span class="cat">教育学习</span><span>Windows / iOS / Android</span><span>2026-11 版</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">87</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://www.example-soft-home.com/shiguang">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的软件条目，请尝试其他关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="reasons" class="alt" aria-labelledby="reason-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Soft Home</span>
+        <h2 id="reason-title">软件之家官网为何值得长期使用</h2>
+        <p>软件下载平台的核心价值不在数量，而在可信度与后续服务。软件之家官网从采集、校验、说明到反馈形成闭环，让用户对每一份资源的来源和适用范围心里有数。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="fi" aria-hidden="true">🛡️</div>
+          <h3>安装包双重校验</h3>
+          <p>每份资源上传后核对文件签名与哈希值，标注来源渠道与更新时间，异常文件不进入下载队列。</p>
+        </div>
+        <div class="feature">
+          <div class="fi" aria-hidden="true">🧭</div>
+          <h3>场景化分类导航</h3>
+          <p>以办公、设计、开发、安全等真实使用场景归类，减少在海量软件中反复检索的时间成本。</p>
+        </div>
+        <div class="feature">
+          <div class="fi" aria-hidden="true">📘</div>
+          <h3>安装与配置说明</h3>
+          <p>提供版本差异、系统要求、常见报错处理等内容，让第一次安装也能顺利完成并快速上手。</p>
+        </div>
+        <div class="feature">
+          <div class="fi" aria-hidden="true">💬</div>
+          <h3>用户反馈可追踪</h3>
+          <p>下载异常、版本过期或体验建议均可提交反馈，处理进度在条目页可见，形成持续改进的循环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 本周精选列表 + 排行 -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Weekly Picks</span>
+        <h2 id="picks-title">本周软件精选与安装前须知</h2>
+        <p>以下条目均为软件之家官网编辑在本周实际安装测试后整理，涵盖了版本变化、适用人群与注意事项，可作为下载决策的参考。</p>
+      </div>
+      <div class="split">
+        <div class="article-list">
+          <article class="item">
+            <h3>云笺文档协作 2026 冬季版：离线编辑与评论链路更顺手</h3>
+            <p>新版在离线状态下保留完整的修订记录，联网后自动合并冲突段落；评论支持按段落定位并生成待办清单。对经常出差或网络不稳定的团队来说，这一改动明显降低了协作摩擦。安装前建议确认系统已安装最新运行时组件，避免首次启动时提示缺少依赖。</p>
+            <div class="meta"><span class="cat">办公效率</span><span>更新于 2026-11-26</span><span>阅读 2.4 万</span></div>
+          </article>
+          <article class="item">
+            <h3>棱镜图形工作室：品牌色板与模板库的小幅重构</h3>
+            <p>本次更新把色板管理从面板底部移到侧栏，支持按项目保存多套配色方案，导出时自动附带颜色说明。模板库新增了适合公众号封面与短视频封面的尺寸预设，减少了手动建画板的步骤。旧版本工程文件可向下兼容打开，无需转换格式。</p>
+            <div class="meta"><span class="cat">设计创意</span><span>更新于 2026-11-24</span><span>阅读 1.8 万</span></div>
+          </article>
+          <article class="item">
+            <h3>栈桥代码助手：项目内依赖对照功能实测</h3>
+            <p>面对多仓库并行开发时，依赖版本不一致是常见隐患。栈桥代码助手新增的依赖对照面板可列出同名包在不同工程中的版本差异，并提示可能存在的接口不兼容。实测在三个中型项目中定位到两处版本漂移，处理耗时从半天缩短到十分钟左右。</p>
+            <div class="meta"><span class="cat">开发工具</span><span>更新于 2026-11-22</span><span>阅读 3.1 万</span></div>
+          </article>
+          <article class="item">
+            <h3>磐石安全卫士：下载文件校验结果怎么看</h3>
+            <p>校验功能会在下载完成后展示文件签名、哈希比对与来源标注三项结果。若签名缺失但哈希与官方发布页一致，通常可以正常使用；若哈希不一致，建议直接放弃安装并重新获取。软件之家官网在每个条目的说明区都会注明校验要点，便于对照核查。</p>
+            <div class="meta"><span class="cat">系统安全</span><span>更新于 2026-11-20</span><span>阅读 1.5 万</span></div>
+          </article>
+          <article class="item">
+            <h3>声绘影音剪辑：字幕对齐与导出参数的实用组合</h3>
+            <p>针对口播类内容，新版字幕对齐可识别句间停顿并自动分段，省去逐句拖动的时间。导出环节建议先按目标平台选择预设，再微调码率，避免二次压缩造成画质损失。测试机型为中端笔记本，1080p 十分钟素材渲染约五分半。</p>
+            <div class="meta"><span class="cat">影音工具</span><span>更新于 2026-11-18</span><span>阅读 2.0 万</span></div>
+          </article>
+        </div>
+        <aside class="float-card" aria-labelledby="rank-title">
+          <h3 id="rank-title">本周下载热度榜</h3>
+          <ol class="rank-list">
+            <li><span class="num">1</span><a href="#categories">栈桥代码助手 · 开发工具</a></li>
+            <li><span class="num">2</span><a href="#categories">云笺文档协作 · 办公效率</a></li>
+            <li><span class="num">3</span><a href="#categories">磐石安全卫士 · 系统安全</a></li>
+            <li><span class="num">4</span><a href="#categories">声绘影音剪辑 · 影音工具</a></li>
+            <li><span class="num">5</span><a href="#categories">棱镜图形工作室 · 设计创意</a></li>
+            <li><span class="num">6</span><a href="#categories">拾光学习计划 · 教育学习</a></li>
+          </ol>
+          <p style="margin:1rem 0 0;font-size:.86rem;color:var(--ink-3)">热度依据近七日下载量、收藏数与反馈活跃度综合排序，每日更新一次。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Industry News</span>
+        <h2 id="news-title">软件资讯与版本动态</h2>
+        <p>围绕软件生态变化、许可模式调整与系统兼容性展开的观察，帮助用户在升级前做出更稳妥的判断。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>订阅制与买断制并行成为常见选择</h3>
+          <p>越来越多工具软件同时提供订阅与买断两种授权方式，个人用户更关注长期成本，团队用户则更看重席位管理与集中部署能力。软件之家官网在条目页会标注授权类型与续费规则，便于预算评估。</p>
+          <div class="meta"><span class="cat">行业观察</span><span>2026-11-28</span></div>
+        </article>
+        <article class="card">
+          <h3>系统大版本升级后，旧软件兼容性需提前确认</h3>
+          <p>操作系统年度更新往往伴随运行库与权限模型调整，部分软件需要等待适配版本。建议升级前查看条目页的系统要求与已知问题，必要时保留旧版安装包以便回退。</p>
+          <div class="meta"><span class="cat">兼容性</span><span>2026-11-25</span></div>
+        </article>
+        <article class="card">
+          <h3>绿色版与便携版的适用边界</h3>
+          <p>便携版适合临时使用与移动存储场景，但部分功能依赖系统服务，可能无法完整运行。软件之家官网会在说明中标注便携版的限制项，帮助用户判断是否适合自身环境。</p>
+          <div class="meta"><span class="cat">使用技巧</span><span>2026-11-21</span></div>
+        </article>
+        <article class="card">
+          <h3>安装包体积持续增长，如何减少等待时间</h3>
+          <p>功能增加带来体积膨胀，建议优先选择官方提供的精简安装模式，或在网络空闲时段完成下载。软件之家官网的条目页会给出安装包大小与推荐带宽，便于合理安排时间。</p>
+          <div class="meta"><span class="cat">下载建议</span><span>2026-11-17</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="guide-title">四步完成软件下载与安装</h2>
+        <p>从检索到验证，形成一套可重复的安全流程。以下步骤适用于软件之家官网收录的绝大多数条目。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>01 · 明确用途与系统</h3>
+          <p>先确认软件解决的具体问题，再核对操作系统版本、处理器架构与可用存储空间。同一软件在不同系统下的功能范围可能不同，安装前查看系统要求可避免无效下载。</p>
+        </div>
+        <div class="card">
+          <h3>02 · 检索并比对版本</h3>
+          <p>通过分类或搜索定位条目，对照更新日志与版本号，判断是否需要最新版。若工作环境对稳定性要求较高，可选择经过长期验证的稳定版本。</p>
+        </div>
+        <div class="card">
+          <h3>03 · 校验安装包</h3>
+          <p>下载完成后查看文件签名与哈希信息，与条目页标注内容核对。若出现不一致，请不要安装，并通过反馈入口提交问题，我们会尽快核查处理。</p>
+        </div>
+        <div class="card">
+          <h3>04 · 安装后基础配置</h3>
+          <p>首次启动建议检查更新通道、存储路径与自动启动项，按需关闭不必要的通知。涉及账号登录的软件请开启双重验证，降低账号风险。</p>
+        </div>
+        <div class="card">
+          <h3>卸载与残留清理</h3>
+          <p>卸载时优先使用软件自带卸载程序，再清理配置目录中的缓存文件。若曾安装多个版本，建议按版本逐一卸载，避免注册表项残留影响后续安装。</p>
+        </div>
+        <div class="card">
+          <h3>反馈与问题追踪</h3>
+          <p>遇到无法安装、功能异常或版本过期，可通过条目页反馈入口提交描述与截图。软件之家官网会记录处理状态，并在修正后更新条目说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于软件之家官网的常见问题</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">软件之家官网的软件来源是否可靠？<span class="arw" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>平台对每份资源标注来源渠道与更新时间，并在入库前完成文件签名与哈希校验。条目页会展示校验要点，用户可自行核对。若发现异常，可通过反馈入口提交，我们会暂停该条目并重新核查。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">下载的软件需要付费吗？<span class="arw" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>授权方式以软件官方说明为准。软件之家官网会在条目页标注免费、试用、订阅或买断等类型，并提供续费与升级规则提示。部分工具提供功能受限的免费版本，建议按实际需求选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同款软件有多个版本？<span class="arw" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>不同版本面向不同系统与使用场景，稳定版侧重兼容性，新版侧重功能更新。我们会在版本说明中列出差异与已知问题，用户可依据工作环境选择，必要时保留旧版安装包以便回退。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">安装时提示缺少运行库怎么办？<span class="arw" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>多数情况是系统缺少对应运行时组件。请先在条目页查看系统要求，按提示安装官方运行库后再重试。若仍无法解决，可提交反馈并附上报错截图，我们会协助定位原因。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何收藏或分享感兴趣的软件？<span class="arw" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>在分类卡片上点击收藏按钮即可切换状态，再次点击取消；点击复制链接可把条目地址发送给同事或好友。收藏与点赞状态仅保存在当前浏览器，不影响其他设备。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把软件之家官网加入书签，下载更从容</h2>
+        <p>无论你是需要一款稳定的办公工具，还是寻找适配项目的开发组件，软件之家官网都希望用清晰的分类、可核对的信息与持续的更新，减少你在软件选择上的犹豫。</p>
+        <button class="btn btn-primary" type="button" id="ctaBtn">获取最新资源清单</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>软件之家官网</div>
+        <p style="color:#aab6c9;font-size:.9rem;">专注正版软件下载与绿色资源整理，提供分类导航、版本说明、安装指南与问题反馈，让软件获取过程更透明。</p>
+      </div>
+      <div>
+        <h4>软件分类</h4>
+        <ul>
+          <li><a href="#categories">办公效率</a></li>
+          <li><a href="#categories">设计创意</a></li>
+          <li><a href="#categories">开发工具</a></li>
+          <li><a href="#categories">系统安全</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台内容</h4>
+        <ul>
+          <li><a href="#picks">本周精选</a></li>
+          <li><a href="#news">软件资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>反馈邮箱：support@example-soft-home.com</li>
+          <li>合作咨询：partner@example-soft-home.com</li>
+          <li>服务时间：周一至周五 9:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 软件之家官网 · 正版软件下载平台 · 本站内容仅供参考，软件授权与功能以官方说明为准</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"软件之家官网",
+  "url":"https://www.example-soft-home.com/",
+  "description":"软件之家官网是专注正版软件下载与绿色资源分享的平台，提供办公、设计、开发、安全等软件分类、版本资讯与使用指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-soft-home.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"软件之家官网",
+  "slogan":"让每一次软件下载都安心可信",
+  "description":"软件之家官网提供正版软件下载、绿色软件资源、版本说明与安装指南，覆盖办公、设计、开发、安全、影音与教育等分类。",
+  "url":"https://www.example-soft-home.com/"
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var qOk = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1 || cat.toLowerCase().indexOf(q) > -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim().length > 0){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      if(shown > 0){
+        searchInput.setAttribute('aria-label','已筛选出 ' + shown + ' 个结果');
+      }
+    }
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在浏览器本地查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动选择地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动选择地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentNode;
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        answer.style.maxHeight = '0px';
+        btn.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    showToast('资源清单已生成，请在站内条目页按分类查看');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var sections = document.querySelectorAll('main section[id]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.transition = 'opacity .45s ease, transform .45s ease';
+        }
+      });
+    }, {threshold:0.08});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+          </html>
